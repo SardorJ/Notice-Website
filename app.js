@@ -52,7 +52,17 @@
   /* ---------- hero: the 10-minute moment, in real time ---------- */
   var hero = $('heroStage');
   if (hero) {
-    var hT = $('heroTime'), hCap = $('heroCap'), hRing = hero.querySelector('.ring');
+    var reel = $('heroReel');
+    if (reel && !reduce) {
+      var shot = reel.querySelector('.screen');
+      if (shot) {
+        var copy = shot.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        reel.appendChild(copy);
+        reel.classList.add('is-loop');
+      }
+    }
+    var hT = $('heroTime'), hCap = $('heroCap'), hRing = hero.querySelector('.hero-island .ring');
     var start = 592, end = 616;
     var renderHero = function (sec) {
       var red = sec >= 600;
@@ -74,6 +84,20 @@
         function () { hT0 = performance.now() - hElapsed * 1000; hRaf = requestAnimationFrame(tick); },
         function () { cancelAnimationFrame(hRaf); });
     }
+  }
+
+  /* Wordmark pill: time on this page. Cyan until 10:00, then the timer's red. */
+  var brandLive = $('brandLive');
+  if (brandLive && !reduce) {
+    var bT = $('brandTime'), bRing = brandLive.querySelector('.ring'), b0 = Date.now();
+    var renderBrand = function () {
+      var sec = (Date.now() - b0) / 1000;
+      bT.textContent = fmt(sec);
+      setRing(bRing, ringFrac(sec, 600));
+      brandLive.classList.toggle('is-red', sec >= 600);
+    };
+    renderBrand();
+    setInterval(renderBrand, 1000);
   }
 
   /* ---------- mini island in "how it works" ---------- */

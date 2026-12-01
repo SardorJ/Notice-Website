@@ -48,7 +48,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="30" height="30"><span>Notice</span></a>
+    <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="30" height="30"><span>Notice</span><span class="brand-live" id="brandLive" aria-hidden="true"><svg class="ring" viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="14"/><circle class="prog" cx="18" cy="18" r="14" pathLength="100" stroke-dasharray="0 100"/></svg><span class="t" id="brandTime">0:00</span></span></a>
     <nav class="nav-links" aria-label="Main">
       <a class="hide-sm" href="#how">How it works</a>
       <a class="hide-sm" href="#faq">FAQ</a>
@@ -59,18 +59,43 @@
 </header>
 
 <main id="main">
-<!-- HERO -->
+<!-- HERO: the timer sits on a cropped, scrolling feed. The 5/10/20 demo stays further down. -->
 <section class="hero hero-c" aria-labelledby="h-hero">
-  <svg class="flow" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path id="flowPath" d="M-20 250 C 160 236, 230 170, 330 160 S 520 150, 600 150 L 840 150 C 960 150, 980 96, 1060 92 S 1180 122, 1260 104 S 1400 70, 1460 52"/></svg>
-  <div class="wrap">
-    <div class="stage-hero" id="heroStage" aria-hidden="true">
-      <div class="halo"></div>
-      <div class="big-island">
-        <svg class="ring" viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="15"/><circle class="prog" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="0 100"/></svg>
+  <div class="stage-hero" id="heroStage" aria-hidden="true">
+    <div class="hero-scroll">
+      <div class="hero-reel" id="heroReel">
+        <div class="screen">
+          <img class="feed" src="assets/demo-feed-photos.jpg" alt="" width="880" height="1912">
+          <div class="ig-ui" aria-hidden="true">
+            <span class="ig-cover" style="left:3.86%;top:7.43%;width:6.6%;height:2.72%"></span>
+            <img class="ig-word" src="assets/icons/instagram-wordmark.svg" alt="">
+            <span class="ig-slot" style="left:77.6%;top:7.5%;width:7%;height:3.75%"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-2.143-1.823-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938m0-2a6.04 6.04 0 0 0-4.797 2.127 6.052 6.052 0 0 0-4.787-2.127A6.985 6.985 0 0 0 .5 9.122c0 3.61 2.55 5.827 5.015 7.97.283.246.569.494.853.747l1.027.918a44.998 44.998 0 0 0 3.518 3.018 2 2 0 0 0 2.174 0 45.263 45.263 0 0 0 3.626-3.115l.922-.824c.293-.26.59-.519.885-.774 2.334-2.025 4.98-4.32 4.98-7.94a6.985 6.985 0 0 0-6.708-7.218Z"/></svg></span>
+            <span class="ig-slot" style="left:88.6%;top:7.35%;width:7.4%;height:3.9%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9 22 2z"/></svg></span>
+            <div class="ig-actions">
+              <span><svg viewBox="0 0 24 24"><path fill="#FF3040" d="M12 21s-7.05-4.55-9.55-8.55C.55 9.85.4 6.35 2.7 4.45 4.65 2.85 7.35 3.05 9.05 4.85 9.7 5.55 10.2 6.4 10.55 7.2c.25.55.95.55 1.2 0 .35-.8.85-1.65 1.5-2.35 1.7-1.8 4.4-2 6.35-.4 2.3 1.9 2.15 5.4.25 8S12 21 12 21z"/></svg>90.4K</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M20.656 17.008a9.993 9.993 0 1 0-3.59 3.615L22 22Z"/></svg>1,204</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9 22 2z"/></svg></span>
+              <span class="end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+            </div>
+            <div class="ig-tabs">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9.005 16.545a2.997 2.997 0 0 1 2.997-2.997A2.997 2.997 0 0 1 15 16.545V22h7V11.543L12 2 2 11.543V22h7.005Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7.25"/><path d="m21 21-4.2-4.2"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5"/><path d="M12 8v8M8 12h8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5"/><path fill="currentColor" stroke="none" d="M10.1 8.7v6.6l5.5-3.3-5.5-3.3z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9.25"/><circle cx="12" cy="10" r="3.1"/><path d="M6.6 18.7a6.2 6.2 0 0 1 10.8 0"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-fade"></div>
+      <div class="u island hero-island">
+        <svg class="ring" viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="14"/><circle class="prog" cx="18" cy="18" r="14" pathLength="100" stroke-dasharray="0 100"/></svg>
         <span class="t" id="heroTime">9:52</span>
       </div>
       <p class="hero-cap" id="heroCap">The timer runs in the Dynamic Island while you scroll.</p>
     </div>
+  </div>
+  <div class="wrap">
     <p class="eyebrow"><img src="assets/icon-192.png" alt="" width="28" height="28">Notice · Mindful screen time</p>
     <h1 id="h-hero">Notice the minutes <span class="acc">while you scroll.</span></h1>
     <ul class="apps" aria-label="Apps you can connect">
@@ -176,7 +201,7 @@
 <section id="why" class="band alt" aria-labelledby="h-why">
   <div class="wrap">
     <p class="label c">While you’re in the app</p>
-    <h2 id="h-why">The minutes, while you’re <span class="acc">still in the app.</span></h2>
+    <h2 id="h-why">The minutes, while you’re still in the app.</h2>
     <p>Most screen time tools either stop you before you open an app, or show you a chart afterwards. Notice shows the time while it’s passing, and the choice stays yours.</p>
     <ol class="timeline">
       <li>
@@ -331,7 +356,7 @@
   <div class="wrap">
     <div class="head">
       <p class="label c">Privacy</p>
-      <h2 id="h-priv">Your data <span class="acc">stays yours.</span></h2>
+      <h2 id="h-priv">Your data stays yours.</h2>
       <p>No account, nothing leaves your iPhone, Notice only knows the apps you connect. The App Store privacy label says <b style="color:var(--text)">Data Not Collected</b>. On Android, nothing leaves your phone. <a href="privacy.html">Read the privacy policy</a>.</p>
     </div>
     <ul class="priv">
@@ -391,7 +416,7 @@
 <section class="final alt" aria-labelledby="h-final">
   <div class="wrap">
     <img class="app-icon" src="assets/icon-192.png" alt="" width="96" height="96" loading="lazy">
-    <h2 id="h-final">See the time <span class="acc">while it passes.</span></h2>
+    <h2 id="h-final">See the time while it passes.</h2>
     <p class="muted" style="margin:0 0 28px;font-size:18px">Free on the App Store and on Google Play. No account. Nothing leaves your iPhone, and on Android nothing leaves your phone.</p>
     <div class="cta"><a class="badge" href="https://apps.apple.com/app/id6794823541" aria-label="Download Notice on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52" loading="lazy"></a>
       <a class="badge" href="https://play.google.com/store/apps/details?id=app.notice" aria-label="Get Notice on Google Play"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="175" height="52" loading="lazy"></a></div>
