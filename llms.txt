@@ -1,0 +1,43 @@
+# Notice
+
+> Notice is a free app for iPhone and Android that shows a live timer while you are still in an app. It does not block anything.
+
+Notice puts a live timer on screen while you are still in the app. On iPhone 14 Pro and later it runs in the Dynamic Island. On other iPhones it shows on the Lock Screen. On Android it is a small floating bubble. You see the minutes add up, and you decide when it is enough.
+
+## What it is
+
+Notice is a live screen time timer. It shows the time while you are still in a connected app, not in a report afterwards. Notice never stops you from using an app. It shows the time, sends a nudge, and can sound an alarm if you turn that on. What you do next is up to you.
+
+## Who it is for
+
+For students, young professionals and anyone who loses track of time on their phone, including people with ADHD or time blindness, who want to use it more mindfully, without hard blocks or guilt.
+
+## Platforms
+
+- iPhone: iOS 18.2 and later. The live timer appears in the Dynamic Island on iPhone 14 Pro and later, and on the Lock Screen on other models.
+- Android: a small floating bubble over a connected app when that app is in front.
+
+- [Notice on the App Store](https://apps.apple.com/app/id6794823541): iPhone app, id6794823541
+- [Notice on Google Play](https://play.google.com/store/apps/details?id=app.notice): Android app, package app.notice
+
+## Price
+
+Notice is free on the App Store and on Google Play. There is no account or sign-up. There are no ads. On Android there are no in-app purchases.
+
+## Privacy
+
+No account, nothing leaves your iPhone, Notice only knows the apps you connect.
+
+On Android, nothing leaves your phone.
+
+## Pages
+
+- [Homepage](https://noticeapp.app/): Live screen time timer for iPhone and Android
+- [Support](https://noticeapp.app/support.html): Setup, permissions and troubleshooting
+- [Privacy](https://noticeapp.app/privacy.html): Privacy policy
+- [Dynamic Island screen time timer](https://noticeapp.app/dynamic-island-screen-time-timer/): How the live timer works on iPhone
+- [How to stop doomscrolling](https://noticeapp.app/how-to-stop-doomscrolling/): Tips for scrolling less, and how Notice shows the time
+- [A gentler alternative to one sec](https://noticeapp.app/one-sec-alternative/): How Notice differs from one sec
+- [Notice vs Opal](https://noticeapp.app/notice-vs-opal/): How Notice differs from Opal
+- [Notice vs Apple Screen Time](https://noticeapp.app/notice-vs-apple-screen-time/): How Notice differs from Apple Screen Time
+- [Minska skärmtid](https://noticeapp.app/sv/minska-skarmtid/): Swedish guide to reducing screen time without blocking apps

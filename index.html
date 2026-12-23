@@ -131,7 +131,7 @@
       "name": "If Notice doesn't block anything, how does it help?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It shows the time while you're still in the app, not in a report afterwards. On iPhone you see the timer count, get a nudge, and see it turn red when you pass your limit. If you want something firmer, you can turn on the hard-limit alarm. On Android the timer turns coral past your limit and stays open, with Done for now or Continue. You can turn on an alarm, which runs on its own interval."
+        "text": "It shows the time while you're still in the app, not in a report afterwards. On iPhone you see the timer count, get a nudge, and see it turn red when you pass your limit. If you want something firmer, you can turn on the hard-limit alarm. On Android the timer turns coral past your limit and stays open, with Done for now or Continue. You can turn on an alarm, which runs on its own interval. A 2025 study in ACM IMWUT found that simply keeping the current session length in view, without blocking anything, cut participants' daily screen time by 38 minutes (10.7%)."
       }
     },
     {
@@ -200,6 +200,38 @@
     },
     {
       "@type": "Question",
+      "name": "Which app helps me scroll less without blocking apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Notice is a free app for iPhone and Android that shows a live timer while you’re still in the app. It doesn’t block anything. On iPhone 14 Pro and later the timer sits in the Dynamic Island; on other iPhones it shows on the Lock Screen. On Android it’s a small floating bubble. You see the minutes add up, and you decide when it’s enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a screen time app with a timer in the Dynamic Island?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Notice shows a live screen time timer in the Dynamic Island on iPhone 14 Pro and later. On other iPhones the timer shows on the Lock Screen. On Android it’s a small floating bubble. Notice is free, with no account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a screen time app for ADHD that doesn’t block apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Notice is for people who lose track of time on their phone, including people with ADHD or time blindness, who want to see the minutes while they scroll. Notice never blocks apps. It shows the time, sends a nudge, and you decide when it’s enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Notice work without an account or collecting data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. No account, nothing leaves your iPhone, Notice only knows the apps you connect. On Android, nothing leaves your phone."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Something isn’t working.",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -249,6 +281,7 @@
       <li class="any">or any other app</li>
     </ul>
     <p class="lead">Notice puts a live timer on screen while you’re still in the app. On iPhone it runs in the Dynamic Island. On Android it’s a small floating bubble. It doesn’t block anything. You see the minutes add up, and you decide when it’s enough.</p>
+    <p class="hero-tagline">For students, young professionals and anyone who loses track of time on their phone, including people with ADHD or time blindness, who want to use it more mindfully, without hard blocks or guilt.</p>
     <div class="cta" id="download">
       <a class="badge" href="https://apps.apple.com/app/id6794823541" aria-label="Download Notice on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52"></a>
       <a class="badge" href="https://play.google.com/store/apps/details?id=app.notice" aria-label="Get Notice on Google Play"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="175" height="52"></a>
@@ -588,7 +621,7 @@
     <div class="head"><p class="label c">FAQ</p><h2 id="h-faq">Questions</h2></div>
     <div class="faq">
       <details><summary>Does Notice block apps?</summary><div><p>No. Notice never stops you from using an app. It shows the time, sends a nudge, and can sound an alarm if you turn that on. What you do next is up to you.</p></div></details>
-      <details><summary>If Notice doesn’t block anything, how does it help?</summary><div><p>It shows the time while you’re still in the app, not in a report afterwards. On iPhone you see the timer count, get a nudge, and see it turn red when you pass your limit. If you want something firmer, you can turn on the hard-limit alarm. On Android the timer turns coral past your limit and stays open, with Done for now or Continue. You can turn on an alarm, which runs on its own interval.</p></div></details>
+      <details><summary>If Notice doesn’t block anything, how does it help?</summary><div><p>It shows the time while you’re still in the app, not in a report afterwards. On iPhone you see the timer count, get a nudge, and see it turn red when you pass your limit. If you want something firmer, you can turn on the hard-limit alarm. On Android the timer turns coral past your limit and stays open, with Done for now or Continue. You can turn on an alarm, which runs on its own interval. A <a href="https://doi.org/10.1145/3749507">2025 study in ACM IMWUT</a> found that simply keeping the current session length in view, without blocking anything, cut participants’ daily screen time by 38 minutes (10.7%).</p></div></details>
       <details><summary>How does Notice know when I open an app?</summary><div><p>On iPhone, through Apple’s Shortcuts app. Notice gives you a ready-made shortcut, and one Shortcuts automation runs it when you open an app you chose. A short picture guide in the app walks you through it. On Android, you grant Usage access and Display over other apps. Notice reads usage events on the phone to know when a connected app is in front.</p></div></details>
       <details><summary>Does Notice need access to my Screen Time data?</summary><div><p>No. Notice doesn’t use Apple’s Screen Time or Family Controls APIs and doesn’t ask for your Screen Time data. On iPhone it asks for Notifications, Live Activities and, only if you want the hard-limit alarm, Alarms. On Android it asks for Usage access and Display over other apps, and a silent “Notice is on” notification stays while it’s watching, because Android requires that for a foreground service.</p></div></details>
       <details><summary>Which iPhones does it work on?</summary><div><p>iOS 18.2 and later. The live timer appears in the Dynamic Island on iPhone 14 Pro and later, and on the Lock Screen on other models. The hard-limit alarm needs iOS 26.1 or later. <a href="/dynamic-island-screen-time-timer/">More: how the Dynamic Island timer works.</a></p></div></details>
@@ -597,6 +630,10 @@
       <details><summary>What does it cost? Do I need an account?</summary><div><p>Notice is free on the App Store and on Google Play. There’s no account or sign-up. On Android there are no ads and no in-app purchases.</p></div></details>
       <details><summary>Is there an Android version?</summary><div><p>Yes. Notice is on Google Play. A small floating timer appears over a connected app when that app is in front. The default is a draggable bubble: a capsule with the time and a progress ring that snaps to either edge. You can switch to a Camera island pill around the front-camera hole, and it falls back to the bubble if there is no usable hole. Size is Small, Medium or Large, and you can set the opacity.</p><p>The ring fills toward the next reminder. At each reminder a short quiet note shows the time in the app. Past the limit the timer turns coral and stays open, with Done for now or Continue. There is no snooze. An optional alarm runs on its own interval, can sound when the phone is quiet, and shows a full-screen cue. The running timer is not shown on the lock screen. Nothing leaves your phone.</p></div></details>
       <details><summary>Which languages does it support?</summary><div><p>On iPhone: English, Swedish, Spanish, French, German, Portuguese, Simplified Chinese, Russian and Arabic. On Android: English and Swedish.</p></div></details>
+      <details><summary>Which app helps me scroll less without blocking apps?</summary><div><p>Notice is a free app for iPhone and Android that shows a live timer while you’re still in the app. It doesn’t block anything. On iPhone 14 Pro and later the timer sits in the Dynamic Island; on other iPhones it shows on the Lock Screen. On Android it’s a small floating bubble. You see the minutes add up, and you decide when it’s enough.</p></div></details>
+      <details><summary>Is there a screen time app with a timer in the Dynamic Island?</summary><div><p>Yes. Notice shows a live screen time timer in the Dynamic Island on iPhone 14 Pro and later. On other iPhones the timer shows on the Lock Screen. On Android it’s a small floating bubble. Notice is free, with no account.</p></div></details>
+      <details><summary>Is there a screen time app for ADHD that doesn’t block apps?</summary><div><p>Notice is for people who lose track of time on their phone, including people with ADHD or time blindness, who want to see the minutes while they scroll. Notice never blocks apps. It shows the time, sends a nudge, and you decide when it’s enough.</p></div></details>
+      <details><summary>Does Notice work without an account or collecting data?</summary><div><p>Yes. No account, nothing leaves your iPhone, Notice only knows the apps you connect. On Android, nothing leaves your phone.</p></div></details>
       <details><summary>Something isn’t working.</summary><div><p>See the <a href="support.html">support page</a> or email <a href="mailto:Noticemindfullscreentime@gmail.com">Noticemindfullscreentime@gmail.com</a>.</p></div></details>
     </div>
   </div>
