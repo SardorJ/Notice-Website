@@ -37,7 +37,15 @@ On Android, nothing leaves your phone.
 - [Privacy](https://noticeapp.app/privacy.html): Privacy policy
 - [Dynamic Island screen time timer](https://noticeapp.app/dynamic-island-screen-time-timer/): How the live timer works on iPhone
 - [How to stop doomscrolling](https://noticeapp.app/how-to-stop-doomscrolling/): Tips for scrolling less, and how Notice shows the time
+- [Compare Notice](https://noticeapp.app/compare/): Hub that compares Notice with one sec, Opal and Apple Screen Time
 - [A gentler alternative to one sec](https://noticeapp.app/one-sec-alternative/): How Notice differs from one sec
-- [Notice vs Opal](https://noticeapp.app/notice-vs-opal/): How Notice differs from Opal
+- [Opal alternative: Notice vs Opal](https://noticeapp.app/notice-vs-opal/): How Notice differs from Opal
 - [Notice vs Apple Screen Time](https://noticeapp.app/notice-vs-apple-screen-time/): How Notice differs from Apple Screen Time
 - [Minska skärmtid](https://noticeapp.app/sv/minska-skarmtid/): Swedish guide to reducing screen time without blocking apps
+
+## Comparisons
+
+- [Compare Notice](https://noticeapp.app/compare/): A hub that compares Notice with one sec, Opal and Apple Screen Time by approach, blocking, platforms, price model and account.
+- [A gentler alternative to one sec](https://noticeapp.app/one-sec-alternative/): one sec pauses you before an app opens; Notice starts a live timer after you open an app and never blocks.
+- [Opal alternative: Notice vs Opal](https://noticeapp.app/notice-vs-opal/): Opal blocks chosen apps with Rules; Notice shows a live timer while you are still in the app and never blocks.
+- [Notice vs Apple Screen Time](https://noticeapp.app/notice-vs-apple-screen-time/): Apple Screen Time shows reports and can set Time Allowances and Schedules; Notice shows a live timer and does not use Screen Time data.

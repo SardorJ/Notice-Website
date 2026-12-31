@@ -310,6 +310,7 @@ footer .guides{gap:8px 18px}
 footer a{color:var(--muted)}
 footer a:hover{color:var(--text)}
 .guide-links{padding:8px 0 0}
+.guide-links p:not(.label){text-align:center;color:var(--muted);margin:0 0 16px}
 .guide-links .guides{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px}
 .doc strong{color:var(--text);font-weight:650}
 .doc .dek{font-size:18px;color:var(--muted);margin:0 0 8px}
