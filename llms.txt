@@ -42,6 +42,7 @@ On Android, nothing leaves your phone.
 - [Opal alternative: Notice vs Opal](https://noticeapp.app/notice-vs-opal/): How Notice differs from Opal
 - [Notice vs Apple Screen Time](https://noticeapp.app/notice-vs-apple-screen-time/): How Notice differs from Apple Screen Time
 - [Minska skärmtid](https://noticeapp.app/sv/minska-skarmtid/): Swedish guide to reducing screen time without blocking apps
+- [Press kit](https://noticeapp.app/press/): Descriptions, fact sheet, logos and screenshots for press
 
 ## Comparisons
 

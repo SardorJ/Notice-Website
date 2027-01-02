@@ -10,6 +10,7 @@ The static website for [Notice – Mindful Screen Time](https://apps.apple.com/a
 | `privacy.html` | Privacy policy |
 | `support.html` | Support: contact, setup, permissions, troubleshooting, deleting data |
 | `terms.html` | Terms of use |
+| `press/` | Press kit: descriptions, fact sheet, icon, logos, screenshots and a zip download |
 | `404.html` | Not-found page (GitHub Pages and Netlify pick it up automatically) |
 | `styles.css`, `app.js` | Shared styles and the interactive demo/preview |
 | `assets/` | App icon, App Store badge, OG image, screenshots |
