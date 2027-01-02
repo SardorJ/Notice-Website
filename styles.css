@@ -289,6 +289,7 @@ details > div p{margin:0 0 10px}
 .doc h1{font-size:clamp(36px,5vw,54px)}
 .doc h2{font-size:26px;margin-top:48px}
 .doc h3{margin-top:28px}
+.doc h4{margin:28px 0 8px;font-size:18px;letter-spacing:-.01em}
 .doc p,.doc li{color:#c9d2d8}
 .doc ul,.doc ol{padding-left:22px}
 .doc li{margin-bottom:10px}
